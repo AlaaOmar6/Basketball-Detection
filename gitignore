@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project outputs (large files)
+project_outputs/
+runs/
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# Videos (large files)
+videos/*.mp4
+videos/*.avi
+videos/*.mov
+
+# Dataset (large files)
+data/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
