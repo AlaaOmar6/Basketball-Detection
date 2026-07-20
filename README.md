@@ -83,11 +83,11 @@ This project implements a comprehensive **computer vision pipeline** for detecti
 | player-layup-dunk | 11 | 🔵 Very Rare |
 
 ### Data Challenges
-- ⚠️ **Class imbalance:** player-layup-dunk has only 11 instances
-- ⚠️ **Small objects:** Basketball is small and fast-moving
-- ⚠️ **Motion blur:** Fast player movement and ball passing
-- ⚠️ **Occlusion:** Players overlapping, ball hidden behind bodies
-- ⚠️ **Lighting variation:** Indoor arena spotlights and shadows
+- **Class imbalance:** player-layup-dunk has only 11 instances
+- **Small objects:** Basketball is small and fast-moving
+- **Motion blur:** Fast player movement and ball passing
+- **Occlusion:** Players overlapping, ball hidden behind bodies
+- **Lighting variation:** Indoor arena spotlights and shadows
 
 ---
 
@@ -247,14 +247,14 @@ MotionBlur(...)                 # Fast player movement
 
 | Class | F1-Score | Precision | Recall | Status |
 |-------|----------|-----------|--------|--------|
-| player | 0.92 | 0.94 | 0.90 | ✅ Excellent |
-| referee | 0.87 | 0.88 | 0.85 | ✅ Excellent |
-| rim | 0.80 | 0.82 | 0.78 | ✅ Good |
-| ball | 0.72 | 0.76 | 0.68 | ⚠️ Moderate |
-| number | 0.67 | 0.68 | 0.65 | ⚠️ Moderate |
-| player-jump-shot | 0.54 | 0.55 | 0.52 | ⚠️ Challenging |
-| player-shot-block | 0.57 | 0.58 | 0.55 | ⚠️ Challenging |
-| player-layup-dunk | 0.44 | 0.45 | 0.42 | ❌ Poor (11 instances) |
+| player | 0.92 | 0.94 | 0.90 | Excellent |
+| referee | 0.87 | 0.88 | 0.85 | Excellent |
+| rim | 0.80 | 0.82 | 0.78 | Good |
+| ball | 0.72 | 0.76 | 0.68 | Moderate |
+| number | 0.67 | 0.68 | 0.65 | Moderate |
+| player-jump-shot | 0.54 | 0.55 | 0.52 | Challenging |
+| player-shot-block | 0.57 | 0.58 | 0.55 | Challenging |
+| player-layup-dunk | 0.44 | 0.45 | 0.42 | Poor (11 instances) |
 
 ### Key Observations
 
@@ -271,11 +271,11 @@ MotionBlur(...)                 # Fast player movement
 
 | Alert | Trigger | Visual Feedback |
 |-------|---------|-----------------|
-| 🔥 **Shot Attempt** | Ball near rim | Red flashing border |
-| ⚠️ **Player Count** | Too many/few players | Orange warning panel |
-| 🏀 **Ball Possession** | Ball close to player | Green info text |
-| 🏀 **Jump Shot** | player-jump-shot detected | Magenta alert |
-| 🔥 **Dunk/Layup** | player-layup-dunk detected | Yellow alert |
+| **Shot Attempt** | Ball near rim | Red flashing border |
+| **Player Count** | Too many/few players | Orange warning panel |
+| **Ball Possession** | Ball close to player | Green info text |
+| **Jump Shot** | player-jump-shot detected | Magenta alert |
+| **Dunk/Layup** | player-layup-dunk detected | Yellow alert |
 
 ### Performance
 
